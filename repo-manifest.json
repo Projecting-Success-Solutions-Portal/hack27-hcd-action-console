@@ -1,0 +1,130 @@
+{
+  "event": {
+    "name": "hack27",
+    "slug": "hack27",
+    "repo": "hack27",
+    "topics": [
+      "solution-centre",
+      "hack27",
+      "microsoft-teams",
+      "microsoft-forms",
+      "youtube",
+      "hackathon",
+      "innovation",
+      "solution-design",
+      "pitching",
+      "judging",
+      "challenge1",
+      "data-visualisation",
+      "dashboards",
+      "survey-data",
+      "ndas",
+      "workplace-harassment",
+      "policy-reform",
+      "data-evidence",
+      "advocacy",
+      "next-js"
+    ],
+    "technologies": [
+      "Microsoft Teams",
+      "Microsoft Forms",
+      "YouTube",
+      "data-visualisation",
+      "dashboards",
+      "survey-data",
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "LLM",
+      "Tailwind CSS",
+      "Power BI",
+      "Microsoft Excel",
+      "PowerPoint",
+      "Python",
+      "Jupyter",
+      "pandas",
+      "scikit-learn",
+      "XGBoost",
+      "SHAP",
+      "NumPy",
+      "SciPy",
+      "matplotlib",
+      "Streamlit",
+      "Plotly",
+      "Ollama",
+      "AI",
+      "large-language-models",
+      "Microsoft 365",
+      "local-ai-models"
+    ]
+  },
+  "visibility": {
+    "event_repo": "public",
+    "team_repos": "public"
+  },
+  "repos": [
+    {
+      "type": "team",
+      "challenge_name": "Team Animation \u2013 Human\u2011Centric Data Challenge",
+      "challenge_description": "This challenge, presented by Team Animation, focuses on capturing and analysing Human\u2011Centric Data (HCD) during the Hackathon to reveal behavioural, emotional and psychological signals that influence team performance. Participants are tasked with collecting live data from teams, analysing emerging patterns, and translating these insights into clear dashboards that support both individual teams (project layer) and Hack organisers (portfolio layer). The goal is to surface early warnings such as stress, disengagement or collaboration breakdowns, enabling timely intervention and improved outcomes.",
+      "challenge_slug": "challenge4",
+      "team_name": "HCD Action Console",
+      "team_slug": "b",
+      "name": "hack27-hcd-action-console",
+      "child_repo_path": "submissions/hack27-challenge4-b",
+      "url": "https://github.com/Projecting-Success-Solutions-Portal/hack27-hcd-action-console.git",
+      "description": "HCD Action Console built a full Human\u2011Centric Data Action Console combining secure data capture, analytics APIs and role\u2011based dashboards to monitor team wellbeing and performance during the Hackathon. The solution supports both a portfolio view for organisers and a team\u2011level view for participants, with optional AI\u2011assisted insight generation.",
+      "key_outcomes": "Enables earlier detection of stress, disengagement and declining performance across teams, supporting faster, targeted interventions and reducing the risk of unnoticed team burnout or delivery failure.",
+      "important_files": [
+        {
+          "path": "Solutions/team-4b/backend/app.py",
+          "purpose": "Backend API exposing portfolio\u2011level and team\u2011level HCD analytics endpoints."
+        },
+        {
+          "path": "Solutions/team-4b/backend/services/portfolio_manager.py",
+          "purpose": "Generates portfolio dashboard insights such as health trends, alerts and support signals."
+        },
+        {
+          "path": "Solutions/team-4b/backend/services/team_view.py",
+          "purpose": "Prepares team\u2011specific wellbeing, cognitive load and performance metrics for dashboards."
+        },
+        {
+          "path": "Solutions/team-4b/db/ai_insights.txt",
+          "purpose": "Example AI\u2011generated portfolio insights summarising behavioural and performance patterns."
+        }
+      ],
+      "required_fields": {
+        "summary": "A secure, API\u2011driven HCD platform providing real\u2011time behavioural insights at team and portfolio level.",
+        "problem": "Early behavioural and psychological risks in teams are hard to detect and act on using traditional reporting.",
+        "approach": "Collect survey\u2011based HCD, analyse it via backend services, and surface insights through role\u2011specific dashboards with optional AI support.",
+        "deliverables": "Backend analytics API, portfolio and team dashboards, and AI\u2011assisted insight outputs."
+      },
+      "thumbnail_path": "Solutions/team-4b/frontend/public/image7.png",
+      "topics": [
+        "solution-centre",
+        "hack27",
+        "challenge4",
+        "fastapi",
+        "python",
+        "streamlit",
+        "pandas",
+        "llm",
+        "ollama",
+        "human-centric-data",
+        "dashboards",
+        "portfolio-oversight",
+        "team-behaviour",
+        "performance-insight"
+      ],
+      "technologies": [
+        "FastAPI",
+        "Python",
+        "Streamlit",
+        "pandas",
+        "LLM",
+        "Ollama"
+      ],
+      "members": []
+    }
+  ]
+}
